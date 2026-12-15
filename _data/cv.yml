@@ -194,6 +194,8 @@ cv:
         icon: fa-solid fa-tag
       - name: Tactile Sensing
         icon: fa-solid fa-tag
+      - name: Physical Agents
+        icon: fa-solid fa-tag
 
     # Certificates:
     #   - name: Machine Learning
